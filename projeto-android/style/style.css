@@ -1,0 +1,115 @@
+@charset "UTF-8";
+@font-face {
+    font-family: 'IDroid';
+    src: url('../fontes/idroid.otf');
+}
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header {
+    min-width: 300px;
+    padding: 12px;
+    text-align: center;
+
+    background-image: linear-gradient(to top, #145528, #024917, #2d9d4e);
+    color: white;
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+header p {
+    margin-bottom: 25px;
+}
+
+header nav {
+    display: flex;
+}
+
+header ul {
+    display: flex;
+    list-style-type: none;
+}
+
+nav > ul > li > a{
+    font-size: 1.2em;
+    text-decoration: none;
+    color: white;
+    padding: 8px;
+}
+
+nav > ul > li > a:hover {
+    background-color: rgba(156, 156, 156, 0.285);
+    border-radius: 8px;
+}
+
+main {
+    padding: 15px;
+}
+
+main h2 {
+    font-family: 'IDroid', sans-serif;
+    margin-bottom: 10px;
+}
+
+main h3 {
+    font-family: 'IDroid', sans-serif;
+    background-image: linear-gradient(to right, rgba(0, 128, 0, 0.301), transparent);
+    margin-bottom: 10px;
+}
+
+main p {
+    text-indent: 30px;
+    line-height: 1.5em;
+    margin-bottom: 15px;
+}
+
+main img {
+    display: block;
+    margin: 10px auto;
+}
+
+#container-video {
+    width: 450px;
+    margin: 20px auto;
+}
+
+#container-video > iframe {
+    width: 100%;
+}
+
+aside {
+    background-color: rgb(176, 255, 176);
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+aside h4 {
+    background-color: rgb(17, 184, 17);
+    padding: 8px;
+    border-radius: 8px 8px 0 0;
+    margin: -10px -10px 0px -10px;
+}
+
+aside ul {
+    list-style-position: inside;
+    columns: 2;
+    margin-bottom: 20px;
+}
+
+footer {
+    background-color: green;
+    color: white;
+    font-weight: bold;
+    font-size: 1.3em;
+    text-align: center;
+    padding: 10px;
+}
