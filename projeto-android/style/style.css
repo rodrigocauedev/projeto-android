@@ -54,11 +54,13 @@ main {
 }
 
 main h2 {
+    color: green;
     font-family: 'IDroid', sans-serif;
     margin-bottom: 10px;
 }
 
 main h3 {
+    color: green;
     font-family: 'IDroid', sans-serif;
     background-image: linear-gradient(to right, rgba(0, 128, 0, 0.301), transparent);
     margin-bottom: 10px;
@@ -94,6 +96,7 @@ aside {
 
 aside h4 {
     background-color: rgb(17, 184, 17);
+    color: white;
     padding: 8px;
     border-radius: 8px 8px 0 0;
     margin: -10px -10px 0px -10px;
@@ -103,6 +106,11 @@ aside ul {
     list-style-position: inside;
     columns: 2;
     margin-bottom: 20px;
+}
+
+.destaque {
+    color: green;
+    font-weight: bolder;
 }
 
 footer {
